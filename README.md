@@ -1,22 +1,31 @@
-<h2> Hello there, I'm Ali Hamza <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="25px"></h2>
+<h3 align="center">Hi, I'm Ali Hamza <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="22px"></h3>
 
-<img align="right" src="https://media2.giphy.com/media/zhYSVCirREeIZtONCI/giphy.gif" width='150'/> 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8B949E&center=true&vCenter=true&width=460&lines=full+stack+web+developer;web+scraping+%C2%B7+bug+fixing+%C2%B7+custom+builds;4%2B+years+of+shipping+things+that+work" alt="intro" />
+</p>
 
-<!-- [![Website](https://img.shields.io/badge/Website-CC5500?style=for-the-badge&logo=&logoColor=white)](WEBSITE_URL) -->
-<!-- [![Twitter](https://img.shields.io/badge/Twitter-1E90FF?style=for-the-badge&logo=twitter&logoColor=white)](TWITTER_URL) -->
-<!-- [![YouTube](https://img.shields.io/badge/YouTube-B22222?style=for-the-badge&logo=youtube&logoColor=white)](YOUTUBE_URL) -->
-<!-- [![Medium](https://img.shields.io/badge/Medium-555555?style=for-the-badge&logo=medium&logoColor=white)](MEDIUM_URL) -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4682B4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alihamza-developer/)
-[![Fiverr](https://img.shields.io/badge/Fiverr-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/alihamza_dev123/)
-[![Upwork](https://img.shields.io/badge/Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e6553890ac2b10d7?mp_source=share)
-[![Quora](https://img.shields.io/badge/Quora-b2332b?style=for-the-badge)](https://www.quora.com/profile/Ali-Hamza-5201)
+```bash
+$ whoami
+ali hamza · full stack web developer · 4+ years
 
-I am a Full Stack Web Developer with 4 years of experience, specializing in web scraping, bug fixing, and building custom projects from scratch. My expertise spans HTML, CSS, JavaScript, Node.js, PHP, and Python, enabling me to deliver seamless front-end and back-end solutions. Whether you need to extract data efficiently, resolve complex code issues, or create a feature-rich website or application tailored to your needs, I’m here to help. With a strong focus on quality, timely delivery, and clear communication, I ensure your project exceeds expectations. Let’s bring your ideas to life!
+$ cat focus.txt
+web scraping · bug fixing · building projects from scratch
 
+$ ls ~/stack
+html  css  javascript  php  python  react  nextjs  nodejs  laravel
+mysql  mongodb  sqlserver  google-cloud
 
-## 👨‍💻 Professional Skills
+$ echo $STATUS
+open for freelance work ✓
+```
 
--  **Language:**  HTML, CSS, JavaScript, PHP, Python
--  **Queue:**  ReactJS, NextJS
--  **DevOps:**  Google Cloud,
--  **Database:** MySQL, MongoDB, SQL Server
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,nextjs,nodejs,laravel,mysql,mongodb,gcp&theme=dark" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/alihamza-developer/"><img src="https://img.shields.io/badge/linkedin-0d1117?style=flat-square&logo=linkedin&logoColor=8b949e" /></a>
+  <a href="https://www.fiverr.com/alihamza_dev123/"><img src="https://img.shields.io/badge/fiverr-0d1117?style=flat-square&logo=fiverr&logoColor=8b949e" /></a>
+  <a href="https://www.upwork.com/freelancers/~01e6553890ac2b10d7?mp_source=share"><img src="https://img.shields.io/badge/upwork-0d1117?style=flat-square&logo=upwork&logoColor=8b949e" /></a>
+  <a href="https://www.quora.com/profile/Ali-Hamza-5201"><img src="https://img.shields.io/badge/quora-0d1117?style=flat-square&logo=quora&logoColor=8b949e" /></a>
+</p>
